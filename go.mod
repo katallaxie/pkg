@@ -16,7 +16,7 @@ replace github.com/google/ko => github.com/google/ko v0.15.1
 require (
 	charm.land/bubbletea/v2 v2.4.1
 	firebase.google.com/go/v4 v4.23.0
-	github.com/creack/pty v1.1.24
+	github.com/creack/pty v1.1.25
 	github.com/fatih/color v1.19.0
 	github.com/go-playground/validator/v10 v10.30.6
 	github.com/gofiber/fiber/v2 v2.52.16
